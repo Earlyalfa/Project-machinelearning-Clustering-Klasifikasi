@@ -1,0 +1,6 @@
+Python
+pandas (data manipulation)
+NumPy (numerical computing)
+matplotlib (data visualization)
+seaborn (data visualization)
+scikit-learn (machine learning)
